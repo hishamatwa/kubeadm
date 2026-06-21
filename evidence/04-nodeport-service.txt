@@ -1,0 +1,2 @@
+NAME         TYPE       CLUSTER-IP      EXTERNAL-IP   PORT(S)        AGE     SELECTOR
+nginx-test   NodePort   10.107.180.56   <none>        80:32580/TCP   2m59s   app=nginx-test

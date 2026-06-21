@@ -1,0 +1,2 @@
+NAME                         READY   STATUS    RESTARTS   AGE     IP           NODE          NOMINATED NODE   READINESS GATES
+nginx-test-b548755db-jh9xd   1/1     Running   0          6m11s   10.244.1.2   worker-node   <none>           <none>

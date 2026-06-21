@@ -1,0 +1,12 @@
+NAMESPACE      NAME                                  READY   STATUS    RESTARTS   AGE     IP            NODE          NOMINATED NODE   READINESS GATES
+default        nginx-test-b548755db-jh9xd            1/1     Running   0          6m11s   10.244.1.2    worker-node   <none>           <none>
+kube-flannel   kube-flannel-ds-9q56h                 1/1     Running   0          42m     192.168.1.9   master-node   <none>           <none>
+kube-flannel   kube-flannel-ds-9rn96                 1/1     Running   0          8m37s   192.168.1.3   worker-node   <none>           <none>
+kube-system    coredns-674b8bbfcf-225d6              1/1     Running   0          44m     10.244.0.2    master-node   <none>           <none>
+kube-system    coredns-674b8bbfcf-b6wf6              1/1     Running   0          44m     10.244.0.3    master-node   <none>           <none>
+kube-system    etcd-master-node                      1/1     Running   0          44m     192.168.1.9   master-node   <none>           <none>
+kube-system    kube-apiserver-master-node            1/1     Running   0          44m     192.168.1.9   master-node   <none>           <none>
+kube-system    kube-controller-manager-master-node   1/1     Running   0          44m     192.168.1.9   master-node   <none>           <none>
+kube-system    kube-proxy-gmhff                      1/1     Running   0          8m37s   192.168.1.3   worker-node   <none>           <none>
+kube-system    kube-proxy-wqldk                      1/1     Running   0          44m     192.168.1.9   master-node   <none>           <none>
+kube-system    kube-scheduler-master-node            1/1     Running   0          44m     192.168.1.9   master-node   <none>           <none>
